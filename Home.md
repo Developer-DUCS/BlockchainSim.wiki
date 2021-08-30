@@ -7,7 +7,7 @@ Add logo here.
 Add project description here.
 
 ## Table of Contents
-* System Inception
+* [System Inception](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception)
 <!---
 * Updated System Inception
 * Sprint 1
