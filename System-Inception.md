@@ -2,20 +2,20 @@
 The System Inception Model provides a high-level view of the Blockchain Simulation. The model encompasses the initial requirements model and technology plan for the system.
 
 **Beyond the Block System Inception**
-* [System Requirements]
-  * [Product Users](link to page)
-  * [Backlog](link to page)
-  * [Use Case Diagram](link to page)
-* [Technology Plan](link to page)
+* [System Requirements](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#system-requirements)
+  * [Product Users](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#product-users)
+  * [Backlog](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#backlog)
+  * [Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#use-case-diagram)
+* [Technology Plan](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#technology-plan)
 
 # System Requirements
 
 ## Product Users
-
+Users table goes here.
 ## Backlog
-
+Back log goes here.
 ## Use Case Diagram
-
+Use case diagram goes here.
 # Technology Plan
 ### Application & Web Development
 | Technology | Experience |
