@@ -31,8 +31,10 @@ Use case diagram goes here.
 ### Web Server Scripting
 | Technology | Experience |
 | :----------------- | :---------------- |
-| PHP | Unknown | 
 | Node.js | Unknown | 
+| PHP | Unknown | 
+| Ruby | Unknown | 
+| Python | Unknown | 
 
 ### Experience Rating Scale
 |Rating Value | Description |
