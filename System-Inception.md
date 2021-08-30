@@ -1,5 +1,5 @@
 # System Inception
-The System Inception Model provides a high-level view of the Blockchain Simulation. The model encompasses the initial requirements model and technology plan for the system.
+The System Inception Model provides a high-level view of the blockchain simulation Beyond the Block. The model encompasses the initial requirements model and technology plan for the system.
 
 **Beyond the Block System Inception**
 * [System Requirements](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#system-requirements)
