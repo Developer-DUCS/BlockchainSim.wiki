@@ -51,10 +51,10 @@ Use case diagram goes here.
 Risk analysis worksheet???
 
 ### Technical Risk Severity
-| ID | Technical Risk | |  | |
+| ID | Technical Risk | Bus-Mkt
 | :----------------- | :---------------- |
-|||
+
 ### Business Goals
 | ID | Business Goal |
 | :----------------- | :---------------- |
-|||
+| Bus-Mkt | Create a Blockchain simulation | 
