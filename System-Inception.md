@@ -18,16 +18,17 @@ Back log goes here.
 ## Use Case Diagram
 Use case diagram goes here.
 # Technology Plan
-### Application & Web Development
+### Web Development
 | Technology | Experience |
 | :----------------- | :---------------- |
-| Java | Unknown | 
-| Swift | Unknown | 
-| HTML 5 | Unknown |  
+| Angular | Unknown | 
+| React | Unknown |  
+| Ruby on Rails | Unknown | 
+| Vue | Unknown |  
 | Javascript | Unknown | 
-| JQuery Mobile | Unknown | 
 | Bootstrap Framework | Unknown| 
-| Iconic Framework | Unknown| 
+| Java | Unknown | 
+| HTML 5 | Unknown |  
 
 ### Web Server Scripting
 | Technology | Experience |
