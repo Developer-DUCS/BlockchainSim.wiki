@@ -2,10 +2,10 @@
 The System Inception Model provides a high-level view of the Blockchain Simulation. The model encompasses the initial requirements model and technology plan for the system.
 
 **Beyond the Block System Inception**
-*[System Requirements]
-  *[Product Users](link to page)
-  *[Backlog](link to page)
-  *[Use Case Diagram](link to page)
+* [System Requirements]
+  * [Product Users](link to page)
+  * [Backlog](link to page)
+  * [Use Case Diagram](link to page)
 * [Technology Plan](link to page)
 
 # System Requirements
