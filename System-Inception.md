@@ -51,7 +51,7 @@ Use case diagram goes here.
 Risk analysis worksheet???
 
 ### Technical Risk Severity
-| ID | Technical Risk | Bus-Mkt
+| ID | Technical Risk | Bus-Mkt |
 | :----------------- | :---------------- |
 
 ### Business Goals
