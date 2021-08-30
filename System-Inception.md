@@ -21,22 +21,22 @@ Use case diagram goes here.
 ### Web Development
 | Technology | Experience |
 | :----------------- | :---------------- |
-| Angular | Unknown | 
-| React | Unknown |  
-| Ruby on Rails | Unknown | 
-| Vue | Unknown |  
-| Javascript | Unknown | 
-| Bootstrap Framework | Unknown| 
-| Java | Unknown | 
-| HTML 5 | Unknown |  
+| Angular | Small Scale | 
+| React | Small Scale |  
+| Ruby on Rails | Small Scale | 
+| Vue | None |  
+| Javascript | Moderate | 
+| Bootstrap Framework | Moderate | 
+| Java | Small Scale | 
+| HTML 5 | Moderate |  
 
 ### Web Server Scripting
 | Technology | Experience |
 | :----------------- | :---------------- |
-| Node.js | Unknown | 
-| PHP | Unknown | 
-| Ruby | Unknown | 
-| Python | Unknown | 
+| Node.js | Small Scale | 
+| PHP | Tutorial | 
+| Ruby | Small Scale | 
+| Python | Moderate | 
 
 ### Experience Rating Scale
 |Rating Value | Description |
