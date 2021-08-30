@@ -35,6 +35,7 @@ The System Inception Model provides a high-level view of the Blockchain Simulati
 | Node.js | Unknown | 
 
 ### Experience Rating Scale
+|Rating Value | Description |
 | :----------------- | :---------------- |
 |None | No experience using the technology.|
 |Tutorial |	Have worked through tutorials on the technology or have used the technology in a class.|
