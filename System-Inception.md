@@ -52,8 +52,8 @@ Risk analysis worksheet???
 
 ### Technical Risk Severity
 | ID | Technical Risk | Bus-Mkt |
-| :----------------- | :---------------- |
-
+| :----------------- | :---------------- | :----------- |
+| Tech-R-1 | Limited experience about Blockchain | H |
 ### Business Goals
 | ID | Business Goal |
 | :----------------- | :---------------- |
