@@ -22,7 +22,7 @@ Use case diagram goes here.
 | Technology | Experience |
 | :----------------- | :---------------- |
 | Angular | Small Scale | 
-**| React | Small Scale |  **
+| **React** | Small Scale |
 | Ruby on Rails | Small Scale | 
 | Vue | None |  
 | Javascript | Moderate | 
@@ -33,7 +33,7 @@ Use case diagram goes here.
 ### Web Server Scripting
 | Technology | Experience |
 | :----------------- | :---------------- |
-**| Node.js | Small Scale | **
+| **Node.js** | Small Scale |
 | PHP | Tutorial | 
 | Ruby | Small Scale | 
 | Python | Moderate | 
@@ -41,7 +41,7 @@ Use case diagram goes here.
 ### Database
 | Technology | Experience |
 | :----------------- | :---------------- |
-**| MySQL | Tutorial | **
+| **MySQL** | Tutorial | 
 | SQLite | None | 
 | Mongo | Tutorial | 
 
