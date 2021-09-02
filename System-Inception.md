@@ -38,6 +38,13 @@ Use case diagram goes here.
 | Ruby | Small Scale | 
 | Python | Moderate | 
 
+### Database
+| Technology | Experience |
+| :----------------- | :---------------- |
+| MySQL | Tutorial | 
+| SQLite | None | 
+| Mongo | Tutorial | 
+
 ### Experience Rating Scale
 |Rating Value | Description |
 | :----------------- | :---------------- |
