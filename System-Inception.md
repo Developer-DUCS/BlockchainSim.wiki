@@ -48,13 +48,18 @@ Use case diagram goes here.
 |Extensive | Have used the technology extensively in a professional setting.|
 
 # Risk Analysis
-[Risk analysis worksheet](https://github.com/Developer-DUCS/BlockchainSim/wiki/SysInceptionRAWorksheet)
+The Risk analysis that follows is based upon the analysis on the following page. [Risk analysis worksheet](https://github.com/Developer-DUCS/BlockchainSim/wiki/SysInceptionRAWorksheet)
 
 ### Technical Risk Severity
 | ID | Technical Risk | Bus-Mkt |
 | :----------------- | :---------------- | :----------- |
 | Tech-R-1 | Limited experience about Blockchain | H |
+
 ### Business Goals
 | ID | Business Goal |
 | :----------------- | :---------------- |
 | Bus-Mkt | Create a Blockchain simulation | 
+
+### Risk Mitigation Plan
+| ID | Risk | Mitigation | 
+| -- | ---- | ---------- |
