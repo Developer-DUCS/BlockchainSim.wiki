@@ -14,6 +14,12 @@
 ### Business Risk Ratings
 | ID | Business Risk | Likelihood | Impact | Severity |
 | -- | ------------- | ---------- | ------ | -------- |
+| **Legend** | | | | |
+| Very High | VH | | | |
+| High | H | | | |
+| Moderate | M | | | |
+| Low | L | | | |
+| Very Low | VL | | | |
 
 ### Technical Risks
 | ID | Technical Risk | Likelihood | 
