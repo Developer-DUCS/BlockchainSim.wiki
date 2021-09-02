@@ -3,6 +3,7 @@
 ### Business Goals
 | ID | Business Goal | Description |
 | -- | ------------- | ----------- |
+| Bus-Usr | Get users interested in the technologies of blockchain. | The goal is to pull the user into the study of blockchains by creating an interactive and easy to use simulation/learning environment. |
 
 ### Business Risks
 | ID | Business Risk | Description |
