@@ -8,6 +8,8 @@
 ### Business Risks
 | ID | Business Risk | Description |
 | -- | ------------- | ----------- |
+| Bus-R-1 | Beyond the Block fails to meet requirements. | Failure to meet requirements will result in an unsatisfied client and/or an unfinished product. |
+
 
 ### Business Risk Ratings
 | ID | Business Risk | Likelihood | Impact | Severity |
