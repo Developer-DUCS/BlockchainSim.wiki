@@ -15,6 +15,7 @@
 ### Business Risk Ratings
 | ID | Business Risk | Likelihood | Impact | Severity |
 | -- | ------------- | ---------- | ------ | -------- |
+| Bus-R-1 | Beyond the Block fails to meet requirements. | | | |
 | **Legend** | | | | |
 | Very High | VH | | | |
 | High | H | | | |
