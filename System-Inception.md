@@ -48,7 +48,7 @@ Use case diagram goes here.
 |Extensive | Have used the technology extensively in a professional setting.|
 
 # Risk Analysis
-Risk analysis worksheet???
+[Risk analysis worksheet](https://github.com/Developer-DUCS/BlockchainSim/wiki/SysInceptionRAWorksheet)
 
 ### Technical Risk Severity
 | ID | Technical Risk | Bus-Mkt |
