@@ -25,8 +25,13 @@
 ### Technical Risks
 | ID | Technical Risk | Likelihood | 
 | -- | -------------- | ---------- |
-| Tech-R-1 | Limited knowledge of blockchain technologies |  |
-
+| Tech-R-1 | Limited knowledge of blockchain technologies | VH  |
+| Tech-R-2 | The app is susceptible to cross-site scripting attack. | H |
+| Tech-R-3 | SQL injection attacks | M |
+| Tech-R-4 | Inadequate testing does not cover requirements. | H |
+| Tech-R-5 | Tools needed for the project are new. | M |
+| Tech-R-6 | Time for the developers to work on the project is limited due to the demands of their class/work schedules. | VH |
+ 
 ### Technical Risk Severity
 | ID | Technical Risk | Likelihood | Bus-Mkt |
 | -- | -------------- | ---------- | ------- |
