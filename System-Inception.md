@@ -19,6 +19,7 @@ Back log goes here.
 Use case diagram goes here.
 # Technology Plan
 ### Web Development
+The technologies we decided to use are preceded by an asterisk.
 | Technology | Experience |
 | :----------------- | :---------------- |
 | Angular | Small Scale | 
