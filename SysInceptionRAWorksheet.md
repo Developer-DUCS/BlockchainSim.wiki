@@ -34,11 +34,11 @@
 | Tech-R-6 | Time for the developers to work on the project is limited due to the demands of their class/work schedules. | VH |
  
 ### Technical Risk Severity
-| ID | Technical Risk | Likelihood | Bus-Usrs | Bus-Val |
-| -- | -------------- | ---------- | -------- | ------- |
-| Tech-R-1 | Limited knowledge of blockchain technologies | | |
-| Tech-R-2 | The app is susceptible to cross-site scripting attack. | | |
-| Tech-R-3 | SQL injection attacks | | |
-| Tech-R-4 | Inadequate testing does not cover requirements. | | |
-| Tech-R-5 | Tools needed for the project are new. | | |
-| Tech-R-6 | Time for the developers to work on the project is limited due to the demands of their class/work schedules. | | |
+| ID | Technical Risk | Bus-Usrs | Bus-Val |
+| -- | -------------- | -------- | ------- |
+| Tech-R-1 | Limited knowledge of blockchain technologies | H | H | 
+| Tech-R-2 | The app is susceptible to cross-site scripting attack. | H | H | 
+| Tech-R-3 | SQL injection attacks | H | H | 
+| Tech-R-4 | Inadequate testing does not cover requirements. | H | H | 
+| Tech-R-5 | Tools needed for the project are new. | M | M | 
+| Tech-R-6 | Time for the developers to work on the project is limited due to the demands of their class/work schedules. | M | M | 
