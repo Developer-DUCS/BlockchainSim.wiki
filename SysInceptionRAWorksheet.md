@@ -17,9 +17,9 @@
 ### Business Risk Ratings
 | ID | Business Risk | Likelihood | Impact | Severity |
 | -- | ------------- | ---------- | ------ | -------- |
-| Bus-R-1 | Beyond the Block fails to meet requirements. | | | |
-| Bus-R-2 | Database/system updates cause an interruption in the simulation | | | |
-| Bus-R-3 | Beyond the Block fails to provide an interactive/interesting simulation | | | |
+| Bus-R-1 | Beyond the Block fails to meet requirements. | L | VH | VH |
+| Bus-R-2 | Database/system updates cause an interruption in the simulation | L | M | M |
+| Bus-R-3 | Beyond the Block fails to provide an interactive/interesting simulation | M | M | M |
 | **Legend** | | | | |
 | Very High | VH | | | |
 | High | H | | | |
