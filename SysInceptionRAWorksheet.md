@@ -3,13 +3,15 @@
 ### Business Goals
 | ID | Business Goal | Description |
 | -- | ------------- | ----------- |
-| Bus-Usrs | Get users interested in the technologies of blockchain. | The goal is to pull the user into the study of blockchains by creating an interactive and easy to use simulation/learning environment. |
-| Bus-Val | Allow instructors and users to create a great learning experience. | In order to teach a broad group of individuals/instructors how to use the blockchain simulation as a learning material. |
+| Bus-Usrs | Get users interested in the technologies of blockchain. | The goal is to pull the user into the study of blockchains by creating an interactive and easy-to-use simulation/learning environment. |
+| Bus-Val | Allow instructors and users to create a great learning experience. | In order to teach a broad group of individuals/instructors how to use the blockchain simulation as learning material. |
 
 ### Business Risks
 | ID | Business Risk | Description |
 | -- | ------------- | ----------- |
 | Bus-R-1 | Beyond the Block fails to meet requirements. | Failure to meet requirements will result in an unsatisfied client and/or an unfinished product. |
+| Bus-R-2 | Database/system updates cause an interruption in the simulation | The simulation app will be dependent on outside data in a database stored on the cloud. An update or change on the database could cause interruption for the users. |
+| Bus-R-3 | Beyond the Block fails to provide an interactive/interesting simulation | Not being interactive/interesting would negatively affect user engagement. |
 
 
 ### Business Risk Ratings
