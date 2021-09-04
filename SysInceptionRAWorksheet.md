@@ -18,6 +18,8 @@
 | ID | Business Risk | Likelihood | Impact | Severity |
 | -- | ------------- | ---------- | ------ | -------- |
 | Bus-R-1 | Beyond the Block fails to meet requirements. | | | |
+| Bus-R-2 | Database/system updates cause an interruption in the simulation | | | |
+| Bus-R-3 | Beyond the Block fails to provide an interactive/interesting simulation | | | |
 | **Legend** | | | | |
 | Very High | VH | | | |
 | High | H | | | |
