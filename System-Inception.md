@@ -77,3 +77,9 @@ The Risk analysis that follows is based upon the analysis on the following page.
 ### Risk Mitigation Plan
 | ID | Risk | Mitigation | 
 | -- | ---- | ---------- |
+| Tech-R-1 | Limited knowledge of blockchain technologies | |
+| Tech-R-2 | The app is susceptible to cross-site scripting attack. | |
+| Tech-R-3 | SQL injection attacks | |
+| Tech-R-4 | Inadequate testing does not cover requirements. | |
+| Tech-R-5 | Tools needed for the project are new. | |
+| Tech-R-6 | Time for the developers to work on the project is limited due to the demands of their class/work schedules. | |
