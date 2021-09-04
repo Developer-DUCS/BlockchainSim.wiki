@@ -16,7 +16,7 @@ Users table goes here.
 ## Backlog
 Back log goes here.
 ## Use Case Diagram
-![Use Case Diagram](images/BtB_UseCaseDgm1.jpg)
+![Use Case Diagram](BlockchainSim/images/BtB_UseCaseDgm1.jpg)
 # Technology Plan
 ### Web Development
 The technologies we decided to use are preceded by an asterisk.
