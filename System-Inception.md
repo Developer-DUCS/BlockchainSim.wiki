@@ -12,7 +12,12 @@ The System Inception Model provides a high-level view of the blockchain simulati
 # System Requirements
 
 ## Product Users
-Users table goes here.
+| **User** | **Description**|
+| :----------------- | :---------------- |
+| Creator | User who will have an account and be allowed to create blockchains. |
+| General User | User who will have access to basic creation tools and be invited to saved blockchains by a creator |
+| Developer | User who has access to server side functions. Generally the development team. |
+
 ## Backlog
 Back log goes here.
 ## Use Case Diagram
