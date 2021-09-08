@@ -25,7 +25,7 @@ The System Inception Model provides a high-level view of the blockchain simulati
 | Login | As a Creator I want to be able to login so I can save block chain data that I have made. |
 | View and change contents of individual blocks. | As a User I want to be able to view and change the contents of a specific block. |
 | View a visualization  | As a User I want to be able to visualize the blockchain simulation to allow for the concept to be better understood. |
-| Save block chain data | As a Creator I want to save my blockchain so I can access it at a later time. |
+| Save blockchain data | As a Creator I want to save my blockchain so I can access it at a later time. |
 | Randomly generate block data based on parameters | As a Creator I want to be able to create an account so I can interact with the app with the settings I choose. |
 | Generate Blockchain | As a Creator I want to be able to create a blockchain so I can properly simulate blockchain technology. |
 | Change scripting language | As a Creator I want to be able to change the parameters of my created block change. |
