@@ -34,7 +34,7 @@ The System Inception Model provides a high-level view of the blockchain simulati
 | Share projects with other users | As a Creator I want to be able to share my blockchain projects with other users. |
 | Interact on other users' projects | As a User I want to be able to interact with blockchain projects that I have been invited to. |
 ## Use Case Diagram
-![Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_UseCaseDgm.jpg)
+![Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_UseCaseDgmUpdated.jpg)
 # Technology Plan
 ### Web Development
 The technologies we decided to use are preceded by an asterisk.
