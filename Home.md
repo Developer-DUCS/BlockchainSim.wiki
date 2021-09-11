@@ -11,5 +11,7 @@ Add project description here.
 * [Updated System Inception](link to page)
 * Sprint 1
   * [Sprint 1 Inception](link to page)
+<!---
   * [Sprint 1 Elaboration](link to page)
   * [Sprint 1 Construction](link to page)
+--->
