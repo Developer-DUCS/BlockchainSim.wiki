@@ -20,14 +20,14 @@
 
 ### Planning Poker Results
 
-[Planning Poker original file](https://github.com/MCS-Drury/SE-Spr2021-Big-Brain-Ducks/blob/main/Documents/planningpoker-results.csv)
+[Planning Poker original file](planning poker)
 
 ## Requirements
 
 ### User Story
 | User Story | Description | Acceptance Criteria | Story Points |
 | ----- | ----- | ----- | ----- |
-| As a shopper I would like to request a pickup/delivery. | An essential function of this app will be for shoppers to request a pickup and delivery from a store. | This will require more forms and encryption, but it will not be as difficult as the login. | 13 |
+|  |  |  |  |
 
 ### Backlog
 | Label | User Story |
