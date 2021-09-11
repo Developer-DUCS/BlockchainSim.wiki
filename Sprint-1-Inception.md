@@ -20,7 +20,6 @@
 
 ### Planning Poker Results
 
-[Planning Poker original file](planning poker)
 
 ## Requirements
 
