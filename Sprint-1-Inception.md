@@ -48,9 +48,9 @@
 ### Abuse Cases 
 | Label | Abuse Case Story | 
 | ----- | ----- |
-| Command/Query Injection | As a Hacker I want to exploit input fields to send custom scripts to the database of the app |
-| Attack the Web Server | As a Server Attacker I want to exploit a vulnerability in the app or website to launch an attack on the apps backend web services |
-| Exploit Development Code | As a Backdoor Searcher I want to look for backdoors in the reverse engineered App left by code developers so that I can formulate an attack on the product |
+|  |  |
+|  |  |
+|  |  |
 
 
 ## Technology Plan
