@@ -32,21 +32,21 @@
 ### Backlog
 | Label | User Story |
 | ----- | ----- |
-| Request a Delivery | As a Shopper, I would like to be able to request for my chosen items to be delivered to my desired address. |
+|  |  |
 
 ### Sprint 1 Use Case Diagram
-![Use Case Diagram](https://github.com/MCS-Drury/SE-Spr2021-Big-Brain-Ducks/blob/main/Images/BBD_Sp1_UseCase.png)
+![Sprint 1 Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_UseCaseDgm_Sp1.jpg)
 
 ### Actor Details
 | Actor | Description |
 | ----- | ----- |
-| Shopper | A shopper is a person who uses the app to request pick up and delivery of items that they shopped and paid for. |
+| |  |
 
 ### Abuse Case Diagram
-![Use Case Diagram](https://github.com/MCS-Drury/SE-Spr2021-Big-Brain-Ducks/blob/main/Images/BBD_Abuse_Case.png)
+![Abuse Case Diagram](...)
 
-### Abuse Cases
-| Label | Abuse Case Story |
+### Abuse Cases 
+| Label | Abuse Case Story | 
 | ----- | ----- |
 | Command/Query Injection | As a Hacker I want to exploit input fields to send custom scripts to the database of the app |
 | Attack the Web Server | As a Server Attacker I want to exploit a vulnerability in the app or website to launch an attack on the apps backend web services |
@@ -57,20 +57,20 @@
 | Technology | Experience Rating|
 | ----------- | ----------- |
 | **Web Development** | |
-| Html | Journeyman |
-| CSS | Journeyman |
-| JavaScript | Journeyman |
-| React Native | Novice |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 | **Databases** | |
-| MongoDB | Apprentice |
-| MySQL | Apprentice |
+|  |  |
+|  |  |
 
 ## Risk Analysis
 | Risk | Migation |
 | ----- | ----- |
-| Limited Experience developing apps | Separate and work on different tutorials online for different languages and software |
-| Time is limited due to class and work load | Use daily planning techniques and set aside specific times to work on the project. |
-|Security Weakness causes system failure | Create a proper testing plan and use risk analysis in each phase. |
+|  |  |
+|  |  |
+|  |  |
 ## Architecture for Sprint 1
-![Use Case Diagram](https://github.com/MCS-Drury/SE-Spr2021-Big-Brain-Ducks/blob/main/Images/BBD_Sp1_Inception_Arch.png)
+![Sprint 1 Architecture](...)
 
