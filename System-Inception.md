@@ -8,7 +8,7 @@ The System Inception Model provides a high-level view of the blockchain simulati
   * [Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#use-case-diagram)
 * [Technology Plan](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#technology-plan)
   * [Experience Rating Scale](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#experience-rating-scale)
-
+* [Initial Architecture] ((https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#initial-architecture)
 # System Requirements
 
 ## Product Users
@@ -102,5 +102,5 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | Tech-R-5 | Tools needed for the project are new. | Schedule for and work through tutorials/books. |
 | Tech-R-6 | Time for the developers to work on the project is limited due to the demands of their class/work schedules. | Use calenders and allocate specific time periods to work on the project. |
 
-### Inital Arquitecture
+## Initial Architecture
 ![Initial Arquitecture Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/initialArchitecture1.jpg)
