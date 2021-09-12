@@ -103,4 +103,4 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | Tech-R-6 | Time for the developers to work on the project is limited due to the demands of their class/work schedules. | Use calenders and allocate specific time periods to work on the project. |
 
 ### Inital Arquitecture
-![Initial Arquitecture Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/initialArquitecture1.png)
+![Initial Arquitecture Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/initialArquitecture1.jpg)
