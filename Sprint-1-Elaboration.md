@@ -31,17 +31,17 @@
 
 #### Object Analysis Create Account
 
-### LogIn Account Analysis
+### Login Account Analysis
 
-#### Object Analysis LogIn Account
+#### Object Analysis Register and Login Account
 
-## Desing
+## Design
 
 ### Elaboration Class Diagram
 
 ### Elaboration Architecture
 
-## Aceptance Plan
+## Acceptance Plan
 
 ### Functionality Test
 
