@@ -16,8 +16,6 @@
 ***
 
 
-
-
 ### Planning Poker Results
 
 Put results here
@@ -72,5 +70,4 @@ Put results here
 | Tools needed for the project are new. | Schedule for and work through tutorials/books. |
 | Time for the developers to work on the project is limited due to the demands of their class/work schedules. | Use calenders and allocate specific time periods to work on the project. |
 ## Architecture for Sprint 1
-![Sprint 1 Architecture](...)
-
+![Sprint 1 Architecture](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/initialArchitecture1.jpg)
