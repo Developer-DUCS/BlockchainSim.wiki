@@ -29,7 +29,7 @@ For Sprint 1, we will begin by allowing users to register and log into their acc
 
 #### Object Analysis
 
-![Sprint 1 Object Analysis](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/object%20analysis.pdf)
+![Sprint 1 Object Analysis](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/sprint1%20object%20analysis.png)
 
 ## Design
 
