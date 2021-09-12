@@ -66,7 +66,7 @@ These are the technologies that will be utilized to build the back and front end
 | CSS |  
 | Javascript |  
 
-### Web Scripting
+### Web Server Scripting
 | Technology | 
 | ------- |
 | Node.js |  
