@@ -8,7 +8,7 @@ The System Inception Model provides a high-level view of the blockchain simulati
   * [Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#use-case-diagram)
 * [Technology Plan](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#technology-plan)
   * [Experience Rating Scale](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#experience-rating-scale)
-* [Initial Architecture] ((https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#initial-architecture)
+* [Initial Architecture](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception#initial-architecture)
 # System Requirements
 
 ## Product Users
