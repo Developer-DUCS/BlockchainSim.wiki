@@ -68,9 +68,9 @@ Put results here
 ## Risk Analysis
 | Risk | Migation |
 | ----- | ----- |
-|  |  |
-|  |  |
-|  |  |
+| Limited knowledge of blockchain technologies | Schedule for and work through tutorials/books. |
+| Tools needed for the project are new. | Schedule for and work through tutorials/books. |
+| Time for the developers to work on the project is limited due to the demands of their class/work schedules. | Use calenders and allocate specific time periods to work on the project. |
 ## Architecture for Sprint 1
 ![Sprint 1 Architecture](...)
 
