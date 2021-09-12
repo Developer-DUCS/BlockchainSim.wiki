@@ -16,7 +16,7 @@
 ***
 
 
-### Planning Poker Results
+## Planning Poker Results
  Planning poker used to decided the number of story to adress during sprint 1 and their difficulty. We assigned a 16 as a max difficulty total for this team to adress.
 | **User Story** | **Planning Poker points difficulty** | **Total** |
 | ----- | ----- | ---- |
