@@ -57,16 +57,15 @@
 
 
 ## Technology Plan
-| Technology | Experience Rating|
-| ----------- | ----------- |
+These are the technologies that will be utilized to build the back and front end necessary on Sprint 1.
+| Technology | 
+| ----------- |
 | **Web Development** | |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-| **Databases** | |
-|  |  |
-|  |  |
+| HTML |  
+| CSS |  
+| Javascript |  
+| **Web Scripting** |  
+| Node.js |  
 
 ## Risk Analysis
 | Risk | Migation |
