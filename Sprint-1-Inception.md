@@ -58,13 +58,15 @@
 
 ## Technology Plan
 These are the technologies that will be utilized to build the back and front end necessary on Sprint 1.
+**Web Development**
 | Technology | 
 | ----------- |
-| **Web Development** | |
 | HTML |  
 | CSS |  
 | Javascript |  
-| **Web Scripting** |  
+**Web Scripting**  
+| Technology | 
+| ------- |
 | Node.js |  
 
 ## Risk Analysis
