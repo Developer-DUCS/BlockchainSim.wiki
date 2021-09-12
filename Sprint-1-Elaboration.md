@@ -8,12 +8,10 @@
  * [Requirements Analysis](#Requirement-Analysis)
    * [Create Account](#Create-Account-Analysis)
      * [Object Analysis](#Object-Analysis-Create-Account)
-   * [LogIn Account](#Login-Account-Analysis)
-     * [Object Analysis](#Object-Analysis-Login-Account)
- * [Desing](#Desing)
+ * [Design](#Design)
    * [Elaboration Class Diagram](#Elaboration-Class-Diagram)
    * [Elaboration Architecture](#Elaboration-Architecture)
- * [Acceptance Plan](#Aceptance-Plan)
+ * [Acceptance Plan](#Acceptance-Plan)
    * [Functionality Test](#Functionality-Test)
    * [Testing Methodology](#Testing-Methodology)
 
@@ -25,15 +23,13 @@
 
 ### Actor Details
 
-## Requirement Analysis
+## Requirements Analysis
 
-### Create Account Analysis
+For Sprint 1, we will begin by allowing users to register and log into their account.
 
-#### Object Analysis Create Account
+#### Object Analysis
 
-### Login Account Analysis
-
-#### Object Analysis Register and Login Account
+insert pic here
 
 ## Design
 
