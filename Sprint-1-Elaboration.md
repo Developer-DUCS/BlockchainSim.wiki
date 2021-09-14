@@ -46,14 +46,23 @@ For Sprint 1, we will begin by allowing users to register and log into their acc
 ## Acceptance Plan
 
 ### Functionality Test
-*Having a user make an account*
+*Creating an account*
 
 By the end of sprint 1 the following will be implemented for allowing a user to register for an account:
-* Will provide input for first name, last name, email, password, and confirm password
+* The page will provide input for first name, last name, email, password, and confirm password
 * The page will prevent new users from creating an account with any empty fields.
 * The page will prevent users to create an account with a false email
 * The page will prevent users to create an account with not matching passwords
+* The page will save the users information to the database
 
+*Logging into an account*
+
+By the end of sprint 1 the following will be implemented to allow a user to login to an account:
+* The page will ask for a user's email and password
+* The page will verify that the inputted email and password are valid, and match what is in the database
+* If the password does not match the email, or the password is incorrect, the page will ask for another attempt
+
+ 
 ### Testing Methodology
 
 ***
