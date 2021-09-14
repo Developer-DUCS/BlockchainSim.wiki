@@ -19,7 +19,9 @@
 
 ### Backlog
 
-### User Case Model
+### Use Case Diagram
+![Sprint 1 Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_UseCaseDgm_Sp1.jpg)
+![Sprint 1 Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_UseCaseDgm_Sp1.jpg)
 
 ### Actor Details
 
