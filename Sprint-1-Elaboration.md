@@ -49,6 +49,10 @@ For Sprint 1, we will begin by allowing users to register and log into their acc
 *Having a user make an account*
 
 By the end of sprint 1 the following will be implemented for allowing a user to register for an account:
+* Will provide input for first name, last name, email, password, and confirm password
+* The page will prevent new users from creating an account with any empty fields.
+* The page will prevent users to create an account with a false email
+* The page will prevent users to create an account with not matching passwords
 
 ### Testing Methodology
 
