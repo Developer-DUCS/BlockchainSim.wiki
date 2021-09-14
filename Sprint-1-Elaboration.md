@@ -62,7 +62,10 @@ By the end of sprint 1 the following will be implemented to allow a user to logi
 * The page will verify that the inputted email and password are valid, and match what is in the database
 * If the password does not match the email, or the password is incorrect, the page will ask for another attempt
 
- 
-### Testing Methodology
+*View a Visualization*
 
+By the end of sprint 1 the following will be implemented for allowing a user to view a visualization of the block chain:
+* 
+### Testing Methodology
+The team will perform an alpha test on the pages to verify that each functionality listed above is implemented correctly. The three pages that will be used for testing are the login page, the create account page, and the view visualization page. Additionally, fake accounts will be used for testing purposes to verify that the login and create an account functionalities are working properly. Most of the functionalities can be verified by whether or not the page can save an account, or if the page can verify a password. 
 ***
