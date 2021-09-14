@@ -46,7 +46,7 @@ For Sprint 1, we will begin by allowing users to register and log into their acc
 ## Acceptance Plan
 
 ### Functionality Test
-    _Having a user make an account_
+    *Having a user make an account*
 By the end of sprint 1 the following will be implemented for allowing a user to register for an account:
 
 ### Testing Methodology
