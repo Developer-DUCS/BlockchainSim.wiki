@@ -30,12 +30,16 @@
 ### User Story
 | User Story | Description | Acceptance Criteria | Story Points |
 | ----- | ----- | ----- | ----- |
-|  |  |  |  |
+| As a creator I would like to create an account |  |  | 3 |
+| As a creator I would like to login to my account |  |  | 3 |
+| As a creator I would like to view a visualization |  |  | 8 |
 
 ### Backlog
 | Label | User Story |
 | ----- | ----- |
-|  |  |
+| Make an Account |  |  
+| Login |  |  
+| View a visualization |  |  
 
 ### Sprint 1 Use Case Diagram
 ![Sprint 1 Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_UseCaseDgm_Sp1.jpg)
@@ -43,7 +47,7 @@
 ### Actor Details
 | Actor | Description |
 | ----- | ----- |
-| |  |
+| Creator | A Creator is anyone who makes an account in order to create their own blockchain simulations. |
 
 ### Abuse Case Diagram
 ![Abuse Case Diagram](...)
