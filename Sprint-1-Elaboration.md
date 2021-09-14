@@ -46,7 +46,7 @@ For Sprint 1, we will begin by allowing users to register and log into their acc
 ## Acceptance Plan
 
 ### Functionality Test
-
+# Having a user make an account
 ### Testing Methodology
 
 ***
