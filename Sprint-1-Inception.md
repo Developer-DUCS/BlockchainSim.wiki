@@ -27,9 +27,9 @@
 ### Backlog
 | Label | User Story |
 | ----- | ----- |
-| Make an Account |  |  
-| Login |  |  
-| View a visualization |  |  
+| Make an Account | As a Creator I want to be able to create an account so I can interact with the app with the settings I choose. |  
+| Login | As a Creator I want to be able to login so I can save block chain data that I have made. |  
+| View a visualization | As a User I want to be able to visualize the blockchain simulation to allow for the concept to be better understood. |  
 
 ### Sprint 1 Use Case Diagram
 ![Sprint 1 Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_UseCaseDgm_Sp1.jpg)
