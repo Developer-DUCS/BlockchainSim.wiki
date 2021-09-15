@@ -24,16 +24,6 @@
 | LogIn into an Account | 3pt | |
 | Create Visualization | 8pt | **14 pt** |
 
-
-## Requirements
-
-### User Story
-| User Story | Description | Acceptance Criteria | Story Points |
-| ----- | ----- | ----- | ----- |
-| As a creator I would like to create an account |  |  | 3 |
-| As a creator I would like to login to my account |  |  | 3 |
-| As a creator I would like to view a visualization |  |  | 8 |
-
 ### Backlog
 | Label | User Story |
 | ----- | ----- |
