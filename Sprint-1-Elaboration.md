@@ -48,6 +48,8 @@ For Sprint 1, we will begin by allowing users to register and log into their acc
 
 ### Elaboration Architecture
 
+![Sprint 1 Architecture](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/elaborationArchitecture.jpg)
+
 ## Acceptance Plan
 
 ### Functionality Test
