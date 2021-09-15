@@ -43,11 +43,13 @@
 ![Abuse Case Diagram](...)
 
 ### Abuse Cases 
-| Label | Abuse Case Story | 
-| ----- | ----- |
-|  |  |
-|  |  |
-|  |  |
+| **Label** | **Abuse Case Story** |
+| --- | --- |
+| Exploit Extraneous Functionality | As a **Server Attacker**, I seek to exploit development code left in the application in order to gain access to the functionality of the app's backend systems. | 
+| Hijacked Redirect | As a **Server Attacker**, I want to redirect to an un-validated page, to which I do not have access. | 
+| Exploit a Security Misconfiguration | As a **Security Prober**, I want to scan the backend of the blockchain simulation system looking for the use of default port numbers, the use of default accounts, or the use of default passwords for applications or system services so that I can devise a way to infiltrate the system.| 
+| Exploit Development Code | As a **Backdoor Searcher**, I want to look for backdoors in the reverse engineered blockchain simulation left by code developers so that I can formulate an attack on either the front end or back end of the product.  |
+---
 
 
 ## Technology Plan
