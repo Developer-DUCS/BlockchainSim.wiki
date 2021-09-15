@@ -40,7 +40,7 @@
 | Creator | A Creator is anyone who makes an account in order to create their own blockchain simulations. |
 
 ### Abuse Case Diagram
-![Abuse Case Diagram](...)
+![Abuse Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_AbuseCaseDgm.jpg)
 
 ### Abuse Cases 
 | **Label** | **Abuse Case Story** |
