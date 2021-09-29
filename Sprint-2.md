@@ -4,8 +4,8 @@
 > * [Requirements](#Requirements)
 >> * [User Story](#User-Story)
 >> * [Backlog](#Backlog)
->> * [Sprint 1 Use Case Diagram](#Sprint-1-Use-Case-Diagram)
-> * [Architecture For Sprint 1](#Architecture-for-Sprint-1)
+>> * [Sprint 2 Use Case Diagram](#Sprint-2-Use-Case-Diagram)
+> * [Architecture For Sprint 2](#Architecture-for-Sprint-2)
 
 ***
 
