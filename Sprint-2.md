@@ -1,6 +1,5 @@
 ## Sprint Inception
 
-* [Sprint 1 Inception](https://github.com/Developer-DUCS/BlockchainSim/wiki/Sprint-1-Inception)
 > * [Planning poker results](#Planning-poker-results)
 > * [Requirements](#Requirements)
 >> * [User Story](#User-Story)
