@@ -27,13 +27,12 @@
 | View a visualization | As a User I want to be able to visualize the blockchain simulation to allow for the concept to be better understood. |  
 
 
-### Sprint 1 Use Case Diagram
-![Sprint 1 Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_UseCaseDgm_Sp1.jpg)
+### Sprint 2 Use Case Diagram
+
 
 ### Actor Details
 | Actor | Description |
 | ----- | ----- |
 | Creator | A Creator is anyone who makes an account in order to create their own blockchain simulations. |
 
-## Architecture for Sprint 1
-![Sprint 1 Architecture](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/initialArchitecture1.jpg)
+## Architecture for Sprint 2
