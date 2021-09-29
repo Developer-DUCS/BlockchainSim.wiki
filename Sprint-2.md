@@ -25,6 +25,7 @@
 | Make an Account | As a Creator I want to be able to create an account so I can interact with the app with the settings I choose. |  
 | Login | As a Creator I want to be able to login so I can save block chain data that I have made. |  
 | View a visualization | As a User I want to be able to visualize the blockchain simulation to allow for the concept to be better understood. |  
+| Create a Database | As a developer, I would like to store website data, such as account information, in a database. |
 
 
 ### Sprint 2 Use Case Diagram
