@@ -29,7 +29,7 @@
 
 
 ### Sprint 2 Use Case Diagram
-![Sprint 1 Architecture](...)
+![Sprint 1 Architecture](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_UseCaseDgmSp2.jpg)
 
 ### Actor Details
 | Actor | Description |
