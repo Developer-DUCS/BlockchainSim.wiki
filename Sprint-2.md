@@ -15,7 +15,7 @@
 | **User Story** | **Planning Poker points difficulty** | **Total** |
 | ----- | ----- | ---- |
 | Create an Account | 3pt | |
-| LogIn into an Account | 3pt | |
+| Login to an Account | 3pt | |
 | Create Visualization | 5pt | |
 | Create a Database| 5pt | **16 pt |
 
