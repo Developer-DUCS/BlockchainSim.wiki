@@ -29,7 +29,7 @@
 
 
 ### Sprint 2 Use Case Diagram
-
+![Sprint 1 Architecture](...)
 
 ### Actor Details
 | Actor | Description |
@@ -38,3 +38,4 @@
 | Developer| A Developer is anyone who has access to admin privileges and access to the server. |
 
 ## Architecture for Sprint 2
+![Sprint 1 Architecture](...)
