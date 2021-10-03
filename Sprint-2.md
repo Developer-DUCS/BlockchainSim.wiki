@@ -38,4 +38,4 @@
 | Developer| A Developer is anyone who has access to admin privileges and access to the server. |
 
 ## Architecture for Sprint 2
-![Sprint 1 Architecture](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_Sp2Architecture.jpg)
+![Sprint 1 Architecture](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_Sp2_Architecture.jpg)
