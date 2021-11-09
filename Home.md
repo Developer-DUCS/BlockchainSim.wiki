@@ -17,5 +17,5 @@ Beyond the Block consists of a web page that simulates how blockchain works. It 
 <!---
   * [Sprint 1 Construction](link to page)
 --->
- * [Sprint 2 & 3](https://github.com/Developer-DUCS/BlockchainSim/wiki/Sprint-2)
+ * [Sprint 2 & 3](https://github.com/Developer-DUCS/BlockchainSim/wiki/Sprint-2&3)
 <!---
