@@ -25,7 +25,7 @@
 | Create a Simulation | As a Creator, I want to be able to create a blockchain simulation. |  
 | Delete a Simulation | As a Creator, I want to be able to delete simulation data. |  
 | Randomly Generate Data Based on Parameters | As a Creator, I want to be able to create a simulation based on parameter values that I input. |  
-| Deploy App the Server | As a Developer, I would like to view my app on a remote server. |
+| Deploy App to Server | As a Developer, I would like to view my app on a remote server. |
 
 
 ### Sprint 2 Use Case Diagram
