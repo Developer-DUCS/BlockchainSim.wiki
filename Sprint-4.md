@@ -28,8 +28,8 @@
 | Deploy App to Server | As a Developer, I would like to view my app on a remote server. |
 
 
-### Sprint 2 Use Case Diagram
-![Sprint 1 Architecture](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/BtB_UseCaseDgmSp2.jpg)
+### Sprint 4 Use Case Diagram
+![Sprint 4 Architecture](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/Sp4_UseCaseDgm.jpg)
 
 ### Actor Details
 | Actor | Description |
