@@ -24,7 +24,7 @@
 | ----- | ----- |
 | Create a Simulation | As a Creator, I want to be able to create a blockchain simulation. |  
 | View a Visualization | As a Creator, I want to be able to delete simulation data. |  
-| Share Projects with Other Users | As a Creator, I want to be able to create a simulation based on parameter values that I input. |  
+| Share Projects with Other Users | As a Creator I want to be able to share my blockchain projects with other users. |  
 | Deploy App to Server | As a Developer, I would like to view my app on a remote server. |
 
 
