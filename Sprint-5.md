@@ -29,7 +29,7 @@
 
 
 ### Sprint 5 Use Case Diagram
-![Sprint 5 Architecture](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/Sp4_UseCaseDgm.jpg)
+![Sprint 5 Use Case Diagram](https://github.com/Developer-DUCS/BlockchainSim/blob/main/images/UseCaseDgmSp5.jpg)
 
 ### Actor Details
 | Actor | Description |
