@@ -1,6 +1,6 @@
 ## Sprint Inception
 
-> * [Planning poker results](#Planning-poker-results)
+
 > * [Requirements](#Requirements)
 >> * [User Story](#User-Story)
 >> * [Backlog](#Backlog)
@@ -10,14 +10,6 @@
 ***
 
 
-## Planning Poker Results
- Planning poker is used to decide the number of stories to address during sprint 1 and their difficulty. We assigned a 16 as a max difficulty total for this team to address.
-| **User Story** | **Planning Poker points difficulty** | **Total** |
-| ----- | ----- | ---- |
-| Create Simulation | 8pt | |
-| View a Visualization | 3pt | |
-| Share Projects with Other Users | 5pt | |
-| Deploy App to Server| 3pt | **16 pt |
 
 ### Backlog
 | Label | User Story |
