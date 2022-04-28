@@ -16,6 +16,7 @@
 | Create a user tutorial| As a user, I want to be able to learn about blockchain with specific info pages.|
 | View a Visualization | As a User I want to be able to visualize the blockchain simulation to allow for the concept to be better understood. |    
 | Deploy App to Server | As a Developer, I would like to view my app on a remote server. |
+| Change verification method | As a Creator I want to be able to change the parameters of my created blockchain. |
 
 
 
