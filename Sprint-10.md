@@ -14,9 +14,9 @@
 ### Backlog
 | Label | User Story |
 | ----- | ----- |
-| Create a Simulation | As a Creator, I want to be able to create a blockchain simulation. |  
+| Create a user tutorial| As a Creator, I want to be able to create a blockchain simulation. |  
 | View a Visualization | As a User I want to be able to visualize the blockchain simulation to allow for the concept to be better understood. |  
-| Share Projects with Other Users | As a Creator I want to be able to share my blockchain projects with other users. |  
+| Change verification method | As a Creator I want to be able to change the parameters of my created blockchain. | 
 | Deploy App to Server | As a Developer, I would like to view my app on a remote server. |
 
 
